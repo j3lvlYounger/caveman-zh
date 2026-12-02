@@ -1,0 +1,22 @@
+{
+  "name": "caveman",
+  "version": "5.1.0+zh.3",
+  "description": "超精简表达模式：删掉套话，保留技术准确性。",
+  "author": {
+    "name": "Julius Brussee",
+    "url": "https://github.com/JuliusBrussee"
+  },
+  "homepage": "https://github.com/JuliusBrussee/caveman",
+  "repository": "https://github.com/JuliusBrussee/caveman",
+  "license": "Apache-2.0",
+  "keywords": [
+    "productivity",
+    "communication",
+    "brevity",
+    "writing"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Caveman（极简表达）"
+  }
+}

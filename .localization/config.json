@@ -1,0 +1,10 @@
+{
+  "plugin": "caveman",
+  "upstream_urls": [
+    "https://github.com/JuliusBrussee/caveman.git",
+    "https://github.com/juliusbrussee/caveman.git"
+  ],
+  "ref": "main",
+  "mirror_url": "https://github.com/j3lvlYounger/caveman-zh.git",
+  "display_name": "Caveman（极简表达）"
+}

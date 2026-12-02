@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "caveman",
+  "description": "超精简表达模式：缩短文字，保留技术术语、代码、命令和精确错误信息。",
+  "owner": {
+    "name": "Julius Brussee",
+    "url": "https://github.com/JuliusBrussee"
+  },
+  "plugins": [
+    {
+      "name": "caveman",
+      "description": "极简表达：删掉套话，清楚保留技术细节。",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "caveman",
+  "displayName": "Caveman",
+  "description": "超精简表达模式：缩短文字，保留技术术语、代码、命令和精确错误信息。",
+  "version": "5.1.0",
+  "author": {
+    "name": "Julius Brussee",
+    "url": "https://github.com/JuliusBrussee"
+  },
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks-cursor.json"
+}

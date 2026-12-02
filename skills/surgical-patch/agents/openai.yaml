@@ -1,0 +1,4 @@
+interface:
+  display_name: "精准修复"
+  short_description: "在最小责任层修复，并提供验证"
+  default_prompt: "使用 $surgical-patch，以小范围且经过验证的改动修复缺陷。"

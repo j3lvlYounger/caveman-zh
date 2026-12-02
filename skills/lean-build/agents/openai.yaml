@@ -1,0 +1,4 @@
+interface:
+  display_name: "精简开发"
+  short_description: "构建最小且完整的功能切片"
+  default_prompt: "使用 $lean-build 实现此功能，不扩展推测性的范围。"

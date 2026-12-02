@@ -1,0 +1,4 @@
+interface:
+  display_name: "验证后停止"
+  short_description: "完成相关验证后停止，不扩大范围"
+  default_prompt: "使用 $verify-and-stop 验证验收条件，不增加任务范围。"

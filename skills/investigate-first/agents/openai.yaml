@@ -1,0 +1,4 @@
+interface:
+  display_name: "先调查再修改"
+  short_description: "修改代码前找出有证据支持的原因"
+  default_prompt: "使用 $investigate-first 诊断故障，再提出修改方案。"

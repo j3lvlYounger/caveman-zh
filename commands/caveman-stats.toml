@@ -1,0 +1,2 @@
+description = "查找 Gemini CLI 会话 token 用量；Caveman 节省量仍未知。"
+prompt = "Tell the user to run Gemini CLI's built-in /stats model for current session token usage, or /stats session for session statistics. This custom prompt cannot invoke a built-in slash command or access the host's live metrics. Do not run the Claude Code caveman-stats reader, inspect .claude transcripts, or estimate saved tokens, percentages, dollars, or lifetime savings. Caveman savings are unknown. Requested options: {{args}}"

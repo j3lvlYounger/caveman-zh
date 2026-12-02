@@ -1,0 +1,4 @@
+interface:
+  display_name: "安全迁移"
+  short_description: "规划可回滚且保护数据的迁移"
+  default_prompt: "使用 $migration 实施迁移，并验证兼容性和回滚方案。"

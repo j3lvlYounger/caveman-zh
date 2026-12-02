@@ -1,0 +1,4 @@
+interface:
+  display_name: "安全重构"
+  short_description: "调整结构时保持行为不变"
+  default_prompt: "使用 $safe-refactor 调整代码结构，保持行为不变。"
